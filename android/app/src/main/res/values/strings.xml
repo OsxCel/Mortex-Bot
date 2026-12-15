@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Mortex</string>
+    <string name="accessibility_service_label">Mortex Ekran Kontrolü</string>
+    <string name="accessibility_service_description">Mortex, yalnızca sen bir cihaz görevini başlattığında mevcut ekranın erişilebilir öğelerini okuyabilir ve dokunma, kaydırma veya yazma işlemleri yapabilir. Ekran içeriği, yapılandırdığın bulut AI sağlayıcısına gönderilen istemlere dahil edilebilir. Otomasyonu durdurmak için bu hizmeti Android ayarlarından istediğin zaman kapatabilirsin.</string>
+</resources>
