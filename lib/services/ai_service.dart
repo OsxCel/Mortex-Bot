@@ -726,7 +726,8 @@ You cannot directly tap the screen in this mode. If the user asks you to perform
   final systemPrompt = buildSystemPrompt();
   final messages = <Map<String, String>>[
    if (settings.useSystemPrompt)
-    {'role': 'system', 'content': systemPrompt}...history,
+    {'role': 'system', 'content': systemPrompt},
+   ...history,
    {
     'role': 'user',
     'content': settings.useSystemPrompt
@@ -746,7 +747,8 @@ You cannot directly tap the screen in this mode. If the user asks you to perform
   final systemPrompt = buildChatSystemPrompt(message);
   final messages = <Map<String, String>>[
    if (settings.useSystemPrompt)
-    {'role': 'system', 'content': systemPrompt}...history,
+    {'role': 'system', 'content': systemPrompt},
+   ...history,
    {
     'role': 'user',
     'content': settings.useSystemPrompt
@@ -799,7 +801,8 @@ You cannot directly tap the screen in this mode. If the user asks you to perform
   final systemPrompt = buildChatSystemPrompt(message);
   final messages = <Map<String, String>>[
    if (settings.useSystemPrompt)
-    {'role': 'system', 'content': systemPrompt}...history,
+    {'role': 'system', 'content': systemPrompt},
+   ...history,
    {
     'role': 'user',
     'content': settings.useSystemPrompt
@@ -962,7 +965,8 @@ Respond with ONLY a single JSON object:
 
   final messages = <Map<String, String>>[
    if (settings.useSystemPrompt)
-    {'role': 'system', 'content': systemPrompt}...history,
+    {'role': 'system', 'content': systemPrompt},
+   ...history,
    {
     'role': 'user',
     'content': settings.useSystemPrompt
@@ -1166,7 +1170,8 @@ HUMAN SPOKEN DELIVERY GUIDELINES:
 ''';
 
   final messages = <Map<String, String>>[
-   {'role': 'system', 'content': systemPrompt}...history,
+   {'role': 'system', 'content': systemPrompt},
+   ...history,
    {'role': 'user', 'content': 'Please answer based on the retrieved information.'},
   ];
 
@@ -1211,7 +1216,8 @@ Analyze the provided visual image with exceptional detail and precision.
   ];
 
   final messages = <Map<String, dynamic>>[
-   {'role': 'system', 'content': systemPrompt}...history,
+   {'role': 'system', 'content': systemPrompt},
+   ...history,
    {'role': 'user', 'content': userContent},
   ];
 

@@ -537,8 +537,8 @@ class _SettingsScreenState extends State<SettingsScreen> {
       ),
      ),
      if (_aiDirty)
-      const Padding(
-       padding: EdgeInsets.only(top: 8),
+      Padding(
+       padding: const EdgeInsets.only(top: 8),
        child: Center(
         child: Text(
          _settings.provider == 'ollama'

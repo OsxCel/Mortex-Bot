@@ -176,7 +176,8 @@ class _OnboardingScreenState extends State<OnboardingScreen>
      Text(subtitle,
        style: theme.textTheme.bodyMedium?.copyWith(
          color: theme.colorScheme.onSurfaceVariant, height: 1.5)),
-     const SizedBox(height: 24)...children,
+     const SizedBox(height: 24),
+     ...children,
     ],
    ),
   );

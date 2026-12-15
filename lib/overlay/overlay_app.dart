@@ -104,7 +104,8 @@ class _OverlayAppState extends State<OverlayApp>
 
  void _sendCommand(Map<String, dynamic> payload) {
   FlutterOverlayWindow.shareData(jsonEncode({
-   'type': 'command'...payload,
+   'type': 'command',
+   ...payload,
   }));
  }
 

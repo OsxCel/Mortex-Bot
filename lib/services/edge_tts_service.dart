@@ -67,7 +67,8 @@ class EdgeTtsService {
  static const int _sha256Adjustment = 0xC9DC06A7;
  static final List<int> _sha256BlockConstants = [
   ..._sha256RoundConstants.sublist(0, 14),
-  _sha256Adjustment..._sha256RoundConstants.sublist(15),
+  _sha256Adjustment,
+  ..._sha256RoundConstants.sublist(15),
  ];
 
  static const int _sha256Sigma0Adjustment = 0x059C0B80;

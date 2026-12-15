@@ -4,7 +4,6 @@ import 'package:flutter/foundation.dart';
 import 'package:flutter/services.dart';
 import 'package:intl/intl.dart';
 
-import 'personality_service.dart';
 import 'settings_service.dart';
 import 'telegram_service.dart';
 import 'voice_service.dart';
@@ -42,8 +41,7 @@ class SentryService extends ChangeNotifier {
    notifyListeners();
 
    if (success) {
-    final msg = PersonalityService.instance.getSentryAck(arm: true);
-    await VoiceService.instance.speak(msg);
+    await VoiceService.instance.speak('Sentry modu etkin. Hareket algılaması açık.');
    }
    return success;
   } catch (e) {
@@ -64,8 +62,7 @@ class SentryService extends ChangeNotifier {
   _breachDetected = false;
   notifyListeners();
 
-  final msg = PersonalityService.instance.getSentryAck(arm: false);
-  await VoiceService.instance.speak(msg);
+  await VoiceService.instance.speak('Sentry modu kapatıldı.');
   return true;
  }
 
